@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="11.0.29" class="java.beans.XMLDecoder">
+ <object class="java.util.HashMap">
+  <void method="put">
+   <string>volume</string>
+   <array class="java.lang.String" length="1">
+    <void index="0">
+     <string>Default</string>
+    </void>
+   </array>
+  </void>
+  <void method="put">
+   <string>camposFormulario, documentoId = 2177</string>
+   <array class="java.lang.String" length="45">
+    <void index="0">
+     <string>cd_chapa</string>
+    </void>
+    <void index="1">
+     <string>cd_coligada</string>
+    </void>
+    <void index="2">
+     <string>cd_evento</string>
+    </void>
+    <void index="3">
+     <string>cd_filial</string>
+    </void>
+    <void index="4">
+     <string>cd_gestor</string>
+    </void>
+    <void index="5">
+     <string>cd_grupo_operador</string>
+    </void>
+    <void index="6">
+     <string>cd_justEvento</string>
+    </void>
+    <void index="7">
+     <string>cd_operador</string>
+    </void>
+    <void index="8">
+     <string>cd_rebocador</string>
+    </void>
+    <void index="9">
+     <string>cd_respRH</string>
+    </void>
+    <void index="10">
+     <string>cd_solicitante</string>
+    </void>
+    <void index="11">
+     <string>dt_CEO</string>
+    </void>
+    <void index="12">
+     <string>dt_competencia</string>
+    </void>
+    <void index="13">
+     <string>dt_evento</string>
+    </void>
+    <void index="14">
+     <string>dt_final</string>
+    </void>
+    <void index="15">
+     <string>dt_gestor</string>
+    </void>
+    <void index="16">
+     <string>dt_inicial</string>
+    </void>
+    <void index="17">
+     <string>dt_operador</string>
+    </void>
+    <void index="18">
+     <string>dt_RH</string>
+    </void>
+    <void index="19">
+     <string>dt_solicitacao</string>
+    </void>
+    <void index="20">
+     <string>login_solicitante</string>
+    </void>
+    <void index="21">
+     <string>nm_CEO</string>
+    </void>
+    <void index="22">
+     <string>nm_colaborador</string>
+    </void>
+    <void index="23">
+     <string>nm_coligada</string>
+    </void>
+    <void index="24">
+     <string>nm_evento</string>
+    </void>
+    <void index="25">
+     <string>nm_filial</string>
+    </void>
+    <void index="26">
+     <string>nm_gestor</string>
+    </void>
+    <void index="27">
+     <string>nm_justEvento</string>
+    </void>
+    <void index="28">
+     <string>nm_operador</string>
+    </void>
+    <void index="29">
+     <string>nm_rebocador</string>
+    </void>
+    <void index="30">
+     <string>nm_respRH</string>
+    </void>
+    <void index="31">
+     <string>nm_solicitante</string>
+    </void>
+    <void index="32">
+     <string>nro_solicitacao</string>
+    </void>
+    <void index="33">
+     <string>obs_CEO</string>
+    </void>
+    <void index="34">
+     <string>obs_gestor</string>
+    </void>
+    <void index="35">
+     <string>obs_operador</string>
+    </void>
+    <void index="36">
+     <string>obs_RH</string>
+    </void>
+    <void index="37">
+     <string>rad_decisaoCEO</string>
+    </void>
+    <void index="38">
+     <string>rad_decisaoGestor</string>
+    </void>
+    <void index="39">
+     <string>rad_decisaoOperador</string>
+    </void>
+    <void index="40">
+     <string>rad_decisaoRHAprovado</string>
+    </void>
+    <void index="41">
+     <string>text_obsEvento</string>
+    </void>
+    <void index="42">
+     <string>vl_dias_evento</string>
+    </void>
+    <void index="43">
+     <string>vl_horaDias</string>
+    </void>
+    <void index="44">
+     <string>vl_hr_evento</string>
+    </void>
+   </array>
+  </void>
+  <void method="put">
+   <string>expediente</string>
+   <array class="java.lang.String" length="1">
+    <void index="0">
+     <string>Default</string>
+    </void>
+   </array>
+  </void>
+  <void method="put">
+   <string>mecanismoPapel</string>
+   <object class="java.util.ArrayList">
+    <void method="add">
+     <object class="com.totvs.tds.ecm.foundation.ws.WorkflowRoleDto">
+      <void property="companyId">
+       <long>1</long>
+      </void>
+      <void property="roleDescription">
+       <string>admin</string>
+      </void>
+      <void property="roleId">
+       <string>admin</string>
+      </void>
+     </object>
+    </void>
+   </object>
+  </void>
+  <void method="put">
+   <string>mecanismo</string>
+   <array class="[Ljava.lang.Object;" length="11">
+    <void index="0">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Associação</string>
+      </void>
+      <void index="1">
+       <string>Associado</string>
+      </void>
+     </array>
+    </void>
+    <void index="1">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Campo de Formulário</string>
+      </void>
+      <void index="1">
+       <string>Campo Formulário</string>
+      </void>
+     </array>
+    </void>
+    <void index="2">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>dpf_di_emp_filial_filtro</string>
+      </void>
+      <void index="1">
+       <string>dpf_di_emp_filial_filtro</string>
+      </void>
+     </array>
+    </void>
+    <void index="3">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>dpf_di_inicio_diadmissao</string>
+      </void>
+      <void index="1">
+       <string>dpf_di_inicio_diadmissao</string>
+      </void>
+     </array>
+    </void>
+    <void index="4">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Executor de Atividade</string>
+      </void>
+      <void index="1">
+       <string>Executor Atividade</string>
+      </void>
+     </array>
+    </void>
+    <void index="5">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Grupo</string>
+      </void>
+      <void index="1">
+       <string>Grupo</string>
+      </void>
+     </array>
+    </void>
+    <void index="6">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Grupos do Colaborador</string>
+      </void>
+      <void index="1">
+       <string>Grupos Colaborador</string>
+      </void>
+     </array>
+    </void>
+    <void index="7">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Papel</string>
+      </void>
+      <void index="1">
+       <string>Papel</string>
+      </void>
+     </array>
+    </void>
+    <void index="8">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição para um Grupo</string>
+      </void>
+      <void index="1">
+       <string>Pool Grupo</string>
+      </void>
+     </array>
+    </void>
+    <void index="9">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição para um Papel</string>
+      </void>
+      <void index="1">
+       <string>Pool Papel</string>
+      </void>
+     </array>
+    </void>
+    <void index="10">
+     <array class="java.lang.Object" length="2">
+      <void index="0">
+       <string>Atribuição por Usuário</string>
+      </void>
+      <void index="1">
+       <string>Usuário</string>
+      </void>
+     </array>
+    </void>
+   </array>
+  </void>
+  <void method="put">
+   <string>forms</string>
+   <object class="java.util.LinkedList">
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>FLUIGADHOC</string>
+      </void>
+      <void property="documentDescription">
+       <string>FLUIGADHOC</string>
+      </void>
+      <void property="documentId">
+       <int>3</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>FLUIGADHOCPROCESS</string>
+      </void>
+      <void property="documentDescription">
+       <string>FLUIGADHOCPROCESS</string>
+      </void>
+      <void property="documentId">
+       <int>4</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_formulario_processo_admissao</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Formulario_Processo_Admissao_RM</string>
+      </void>
+      <void property="documentId">
+       <int>26</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_cadastro_status</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Status</string>
+      </void>
+      <void property="documentId">
+       <int>27</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_configuracoes</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Configuracoes</string>
+      </void>
+      <void property="documentId">
+       <int>28</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_cadastro_jornada</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Jornada</string>
+      </void>
+      <void property="documentId">
+       <int>29</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_tipo_documento</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Tipo_Documento</string>
+      </void>
+      <void property="documentId">
+       <int>30</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_dataset</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Dataset</string>
+      </void>
+      <void property="documentId">
+       <int>31</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_configuracao</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Configuracoes</string>
+      </void>
+      <void property="documentId">
+       <int>32</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_beneficio</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Beneficios</string>
+      </void>
+      <void property="documentId">
+       <int>33</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_funcao_jornada</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Funcao_Jornada</string>
+      </void>
+      <void property="documentId">
+       <int>34</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_compl_contrato</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Comp_Contrato</string>
+      </void>
+      <void property="documentId">
+       <int>35</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_dataset_estrutura</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Dataset_Estrutura</string>
+      </void>
+      <void property="documentId">
+       <int>36</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_grupo_tipo_contrato</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Grupo_Tipo_Contrato</string>
+      </void>
+      <void property="documentId">
+       <int>37</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_tipo_contrato</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Tipo_Contrato</string>
+      </void>
+      <void property="documentId">
+       <int>38</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_traducao_campo</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Traducao_Campo</string>
+      </void>
+      <void property="documentId">
+       <int>1982</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_traducao_campo_valor</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Traducao_Campo_Valor</string>
+      </void>
+      <void property="documentId">
+       <int>1984</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_restricoes_cpf</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Formulario_Restricao_CPF</string>
+      </void>
+      <void property="documentId">
+       <int>1986</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>dpf_di_compl_vt</string>
+      </void>
+      <void property="documentDescription">
+       <string>Digte_Public_Form_Di_Compl_VT</string>
+      </void>
+      <void property="documentId">
+       <int>1988</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>ds_configIntegracao</string>
+      </void>
+      <void property="documentDescription">
+       <string>Configuração de Integração</string>
+      </void>
+      <void property="documentId">
+       <int>2166</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>ds_rebocadores</string>
+      </void>
+      <void property="documentDescription">
+       <string>Rebocadores</string>
+      </void>
+      <void property="documentId">
+       <int>2169</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>ds_justificativasEventos</string>
+      </void>
+      <void property="documentDescription">
+       <string>Justificativas - Eventos HE</string>
+      </void>
+      <void property="documentId">
+       <int>2173</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>ds_maritimoHEGratificacoes</string>
+      </void>
+      <void property="documentDescription">
+       <string>Marítimos - HE e Gratificações</string>
+      </void>
+      <void property="documentId">
+       <int>2177</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>ds_filial_grupo_operadores</string>
+      </void>
+      <void property="documentDescription">
+       <string>Filial x Grupo de Operadores</string>
+      </void>
+      <void property="documentId">
+       <int>2179</int>
+      </void>
+     </object>
+    </void>
+    <void method="add">
+     <object class="com.totvs.technology.ecmrestclient.cardindexpublisher.FormVO">
+      <void property="datasetName">
+       <string>ds_periodo_ponto</string>
+      </void>
+      <void property="documentDescription">
+       <string>Período de Ponto</string>
+      </void>
+      <void property="documentId">
+       <int>2220</int>
+      </void>
+     </object>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>

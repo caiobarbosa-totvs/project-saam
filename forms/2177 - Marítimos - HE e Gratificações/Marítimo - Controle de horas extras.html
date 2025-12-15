@@ -1,0 +1,441 @@
+<html>
+<head>
+<link type="text/css" rel="stylesheet"
+	href="/style-guide/css/fluig-style-guide.min.css" />
+<script type="text/javascript"
+	src="/portal/resources/js/jquery/jquery.js"></script>
+<script type="text/javascript"
+	src="/portal/resources/js/jquery/jquery-ui.min.js"></script>
+<script type="text/javascript"
+	src="/portal/resources/js/mustache/mustache-min.js"></script>
+<script type="text/javascript"
+	src="/style-guide/js/fluig-style-guide.min.js" charset="utf-8"></script>
+</head>
+<body>
+	<div class="fluig-style-guide">
+		<form name="form" role="form">
+
+			<div class="panel panel-default">
+				<div class="panel-body">
+					<h1>
+						<b>Controle de horas extras</b>
+					</h1>
+				</div>
+			</div>
+
+			<div class="panel panel-default" id="div_solicitacao">
+				<div class="panel-heading ">
+					<h3 class="panel-title">
+						<b>Dados da solicitação</b>
+					</h3>
+				</div>
+				<div class="panel-body">
+					<div class="form-group row">
+						<div class="col-md-3">
+							<label for="nro_solicitacao">Nº da solicitação</label> <input
+								type="text" class="form-control" name="nro_solicitacao"
+								id="nro_solicitacao" readonly="readonly">
+						</div>
+						<div class="col-md-4">
+							<label for="nm_solicitante">Solicitante</label> <input
+								type="hidden" name="cd_solicitante" id="cd_solicitante">
+							<input type="hidden" name="login_solicitante"
+								id="login_solicitante"> <input type="text"
+								class="form-control" name="nm_solicitante" id="nm_solicitante"
+								readonly="readonly">
+						</div>
+						<div class="col-md-2">
+							<label for="dt_solicitacao">Data</label> <input type="text"
+								class="form-control" name="dt_solicitacao" id="dt_solicitacao"
+								readonly="readonly">
+						</div>
+					</div>
+
+					<fieldset style="padding: 10px 15px;">
+						<legend>Período da Folha</legend>
+						<div class="form-group row">
+							<div class="col-md-2">
+								<label for="dt_inicial">Data inicial</label> <input type="text"
+									class="form-control" name="dt_inicial" id="dt_inicial"
+									readonly="readonly">
+							</div>
+							<div class="col-md-2">
+								<label for="dt_final">Data Final</label> <input type="text"
+									class="form-control" name="dt_final" id="dt_final"
+									readonly="readonly">
+							</div>
+							<div class="col-md-2">
+								<label for="dt_competencia">Competência</label> <input
+									type="text" class="form-control" name="dt_competencia"
+									id="dt_competencia" readonly="readonly">
+							</div>
+						</div>
+					</fieldset>
+
+					<div class="form-group row">
+						<div class="col-md-2">
+							<label for="cd_coligada">Cód. Coligada</label> <input type="text"
+								class="form-control" name="cd_coligada" id="cd_coligada"
+								readonly="readonly">
+						</div>
+
+						<div class="col-md-4">
+							<label for="nm_coligada">Coligada</label> <input type="zoom"
+								id="nm_coligada" name="nm_coligada"
+								data-zoom="{
+									'displayKey':'NOME_FANTASIA',
+									'datasetId':'ds_coligadas', 
+									'maximumSelectionLength':'1',
+									'placeholder':'Selecione a coligada',
+									'fields':[
+										{'field':'CODCOLIGADA', 'label':'Código'},
+										{'field':'NOME_FANTASIA', 'label':'Nome', 'standard':'true'}
+									]
+								}" />
+						</div>
+
+						<div class="col-md-2">
+							<label for="cd_filial">Cód. Filial</label> <input type="text"
+								class="form-control" name="cd_filial" id="cd_filial"
+								readonly="readonly">
+						</div>
+
+						<div class="col-md-4">
+							<label for="nm_filial">Filial</label> <input type="zoom"
+								id="nm_filial" name="nm_filial"
+								data-zoom="{
+									'displayKey':'NOME_FANTASIA',
+									'datasetId':'ds_filiais',
+									'maximumSelectionLength':'1',
+									'placeholder':'Selecione a filial',
+									'fields':[
+										{'field':'CODFILIAL', 'label':'Código'},
+										{'field':'NOME_FANTASIA', 'label':'Nome', 'standard':'true'}
+									]
+								}" />
+						</div>
+					</div>
+
+					<div class="form-group row">
+						<div class="col-md-4">
+							<label for="nm_rebocador">Rebocador</label> <input type="hidden"
+								name="cd_rebocador" id="cd_rebocador"> <input
+								type="zoom" id="nm_rebocador" name="nm_rebocador"
+								data-zoom="{
+									'displayKey':'DESCRICAO',
+									'datasetId':'ds_rebocadores',
+									'maximumSelectionLength':'1',
+									'placeholder':'Selecione o rebocador',
+									'fields':[
+										{'field':'CODIGO', 'label':'Código'},
+										{'field':'DESCRICAO', 'label':'Nome', 'standard':'true'}
+									]
+								}" />
+						</div>
+
+						<div class="col-md-4">
+							<label for="nm_evento">Evento</label> <input type="hidden"
+								name="cd_evento" id="cd_evento"> <input type="zoom"
+								id="nm_evento" name="nm_evento"
+								data-zoom="{
+									'displayKey':'DESCRICAO',
+									'datasetId':'ds_evento',
+									'maximumSelectionLength':'1',
+									'placeholder':'Selecione o evento',
+									'fields':[
+										{'field':'CODIGO', 'label':'Código'},
+										{'field':'DESCRICAO', 'label':'Evento', 'standard':'true'},
+										{'field':'EVE_TIPO', 'label':'Tipo', 'visible':'false'}
+									]
+								}" />
+						</div>
+
+						<div class="col-md-4">
+							<label for="nm_justEvento">Justificativa - Evento</label> <input
+								type="hidden" name="cd_justEvento" id="cd_justEvento"> <input
+								type="zoom" id="nm_justEvento" name="nm_justEvento"
+								data-zoom="{
+									'displayKey':'DESCRICAO',
+									'datasetId':'ds_justificativasEventos',
+									'maximumSelectionLength':'1',
+									'placeholder':'Selecione a justificativa',
+									'fields':[
+										{'field':'CODIGO', 'label':'Código'},
+										{'field':'DESCRICAO', 'label':'Descrição', 'standard':'true'}
+									]
+								}" />
+						</div>
+					</div>
+
+					<div class="form-group row">
+						<div class="col-md-4">
+							<label for="text_obsEvento">Observações</label>
+							<textarea class="form-control" name="text_obsEvento"
+								id="text_obsEvento" rows="5" cols="50"></textarea>
+						</div>
+					</div>
+
+					<div class="form-group row">
+						<div class="col-md-2">
+							<label for="cd_chapa">Chapa</label> <input type="text"
+								class="form-control" name="cd_chapa" id="cd_chapa"
+								readonly="readonly">
+						</div>
+						<div class="col-md-4">
+							<label for="nm_colaborador">Colaborador</label> <input
+								type="zoom" id="nm_colaborador" name="nm_colaborador"
+								data-zoom="{
+									'displayKey':'NOME',
+									'datasetId':'ds_colaborador_por_filial',
+									'maximumSelectionLength':'1',
+									'placeholder':'Selecione o colaborador',
+									'fields':[
+										{'field':'CHAPA', 'label':'Chapa'},
+										{'field':'NOME', 'label':'Nome', 'standard':'true'}
+									]
+								}" />
+						</div>
+
+						<div class="col-md-2">
+							<label for="dt_evento">Data</label> <input type="text"
+								class="form-control" name="dt_evento" id="dt_evento">
+						</div>
+
+						<div class="col-md-2">
+							<label for="vl_dias_evento">Qtd. Dias</label> <input type="text"
+								class="form-control" name="vl_dias_evento" id="vl_dias_evento">
+						</div>
+
+						<div class="col-md-2">
+							<label for="vl_hr_evento">Horas</label> <input type="text"
+								class="form-control" name="vl_hr_evento" id="vl_hr_evento">
+						</div>
+					</div>
+					<div class="form-group row">
+						<div class="col-md-2">
+							<label for="vl_horaDias">Valor Horas extras</label> <input
+								type="text" class="form-control" name="vl_horaDias"
+								id="vl_horaDias" readonly="readonly">
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="panel panel-default fs-display-none" id="div_operador">
+				<div class="panel-heading ">
+					<h3 class="panel-title">
+						<b>Validação - Operador</b>
+					</h3>
+				</div>
+				<div class="panel-body">
+					<div class="form-group row">
+						<div class="col-md-4">
+							<label for="nm_operador">Responsável</label> <input type="hidden"
+								name="cd_grupo_operador" id="cd_grupo_operador"> <input
+								type="hidden" name="cd_operador" id="cd_operador"> <input
+								type="text" class="form-control" name="nm_operador"
+								id="nm_operador" readonly="readonly">
+						</div>
+						<div class="col-md-2">
+							<label for="dt_operador">Data</label> <input type="text"
+								class="form-control" name="dt_operador" id="dt_operador"
+								readonly="readonly">
+						</div>
+					</div>
+					<div class="form-group row">
+						<div class="col-md-3">
+							<label for="rad_decisaoOperadorAprovado"
+								class="control-label required">Decisão <span
+								class="text-danger">*</span></label>
+							<div class="radio">
+								<label> <input name="rad_decisaoOperador"
+									id="rad_decisaoOperadorAprovado" value="aprovado" type="radio">
+									<span class="">Validado</span>
+								</label>
+							</div>
+							<div class="radio">
+								<label> <input name="rad_decisaoOperador"
+									id="rad_decisaoOperadorReprovado" value="reprovado"
+									type="radio"> <span class="">Não validado</span>
+								</label>
+							</div>
+						</div>
+						<div class="col-md-6">
+							<label for="obs_operador">Observações / Justificativas</label>
+							<textarea class="form-control" name="obs_operador"
+								id="obs_operador" rows="5" cols="50"></textarea>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="panel panel-default fs-display-none" id="div_gestor">
+				<div class="panel-heading ">
+					<h3 class="panel-title">
+						<b>Aprovação - Gestor</b>
+					</h3>
+				</div>
+				<div class="panel-body">
+					<div class="form-group row">
+						<div class="col-md-4">
+							<label for="nm_gestor">Responsável</label> <input type="hidden"
+								name="cd_gestor" id="cd_gestor"> <input type="text"
+								class="form-control" name="nm_gestor" id="nm_gestor"
+								readonly="readonly">
+						</div>
+						<div class="col-md-2">
+							<label for="dt_gestor">Data</label> <input type="text"
+								class="form-control" name="dt_gestor" id="dt_gestor"
+								readonly="readonly">
+						</div>
+					</div>
+					<div class="form-group row">
+						<div class="col-md-3">
+							<label for="rad_decisaoGestorAprovado"
+								class="control-label required">Decisão <span
+								class="text-danger">*</span></label>
+							<div class="radio">
+								<label> <input name="rad_decisaoGestor"
+									id="rad_decisaoGestorAprovado" value="aprovado" type="radio">
+									<span class="">Aprovado</span>
+								</label>
+							</div>
+							<div class="radio">
+								<label> <input name="rad_decisaoGestor"
+									id="rad_decisaoGestorReprovado" value="reprovado" type="radio">
+									<span class="">Reprovado</span>
+								</label>
+							</div>
+						</div>
+						<div class="col-md-6">
+							<label for="obs_gestor">Observações / Justificativas</label>
+							<textarea class="form-control" name="obs_gestor" id="obs_gestor"
+								rows="5" cols="50"></textarea>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="panel panel-default fs-display-none" id="div_RH">
+				<div class="panel-heading ">
+					<h3 class="panel-title">
+						<b>Aprovação - RH</b>
+					</h3>
+				</div>
+				<div class="panel-body">
+					<div class="form-group row">
+						<div class="col-md-4">
+							<label for="nm_respRH">Responsável</label> <input type="hidden"
+								name="cd_respRH" id="cd_respRH"> <input type="text"
+								class="form-control" name="nm_respRH" id="nm_respRH"
+								readonly="readonly">
+						</div>
+						<div class="col-md-2">
+							<label for="dt_RH">Data</label> <input type="text"
+								class="form-control" name="dt_RH" id="dt_RH" readonly="readonly">
+						</div>
+					</div>
+					<div class="form-group row">
+						<div class="col-md-3">
+							<label for="rad_decisaoRHAprovado" class="control-label required">Decisão
+								<span class="text-danger">*</span>
+							</label>
+							<div class="radio">
+								<label> <input name="rad_decisaoRH"
+									id="rad_decisaoRHAprovado" value="aprovado" type="radio">
+									<span class="">Aprovado</span>
+								</label>
+							</div>
+							<div class="radio">
+								<label> <input name="rad_decisaoRH"
+									id="rad_decisaoRHReprovado" value="reprovado" type="radio">
+									<span class="">Reprovado</span>
+								</label>
+							</div>
+						</div>
+						<div class="col-md-6">
+							<label for="obs_RH">Observações / Justificativas</label>
+							<textarea class="form-control" name="obs_RH" id="obs_RH" rows="5"
+								cols="50"></textarea>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="panel panel-default fs-display-none" id="div_CEO">
+				<div class="panel-heading ">
+					<h3 class="panel-title">
+						<b>Aprovação - CEO</b>
+					</h3>
+				</div>
+				<div class="panel-body">
+					<div class="form-group row">
+						<div class="col-md-4">
+							<label for="nm_CEO">Responsável</label> <input type="hidden"
+								name="cd_CEO" id="cd_CEO"> <input type="text"
+								class="form-control" name="nm_CEO" id="nm_CEO"
+								readonly="readonly">
+						</div>
+						<div class="col-md-2">
+							<label for="dt_CEO">Data</label> <input type="text"
+								class="form-control" name="dt_CEO" id="dt_CEO"
+								readonly="readonly">
+						</div>
+					</div>
+					<div class="form-group row">
+						<div class="col-md-3">
+							<label for="rad_decisaoCEOAprovado"
+								class="control-label required">Decisão <span
+								class="text-danger">*</span></label>
+							<div class="radio">
+								<label> <input name="rad_decisaoCEO"
+									id="rad_decisaoCEOAprovado" value="aprovado" type="radio">
+									<span class="">Aprovado</span>
+								</label>
+							</div>
+							<div class="radio">
+								<label> <input name="rad_decisaoCEO"
+									id="rad_decisaoCEOReprovado" value="reprovado" type="radio">
+									<span class="">Reprovado</span>
+								</label>
+							</div>
+						</div>
+						<div class="col-md-6">
+							<label for="obs_CEO">Observações / Justificativas</label>
+							<textarea class="form-control" name="obs_CEO" id="obs_CEO"
+								rows="5" cols="50"></textarea>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</form>
+	</div>
+
+	<script type="text/javascript"
+		src="/style-guide/js/fluig-style-guide.min.js" charset="utf-8"></script>
+
+	<!-- 1. atividade.js - Contexto Fluig -->
+	<script type="text/javascript" src="atividade.js" charset="utf-8"></script>
+
+	<!-- 2. utils.js - Utilitários -->
+	<script type="text/javascript" src="utils.js" charset="utf-8"></script>
+
+	<!-- 3. enableFields.js - Contém CONFIG + HABILITAÇÃO -->
+	<!-- ⚠️ IMPORTANTE: Carregar PRIMEIRO (define getValidationRule, getRequiredFieldsForActivity) -->
+	<script type="text/javascript" src="enableFields.js" charset="utf-8"></script>
+
+	<!-- 4. requiredFieldsRule.js - Usa config de enableFields -->
+	<script type="text/javascript" src="requiredFieldsRule.js"
+		charset="utf-8"></script>
+
+	<!-- 5. beforeSendValidate.js - Usa config de enableFields -->
+	<script type="text/javascript" src="beforeSendValidate.js"
+		charset="utf-8"></script>
+
+	<!-- 6. custom.js - Orquestra tudo -->
+	<script type="text/javascript" src="custom.js" charset="utf-8"></script>
+</body>
+
+</body>
+</html>

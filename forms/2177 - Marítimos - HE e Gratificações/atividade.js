@@ -1,0 +1,8 @@
+var Atividades = {
+    INICIO: 4,
+    INICIO_CORRECAO: 6,
+    VALIDACAO_OPERADOR: 36,
+    APROVACAO_GESTOR: 2,
+    APROVACAO_RH: 8,
+    APROVACAO_CEO: 13
+};
